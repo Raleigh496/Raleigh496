@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi everyone, I'm Raleigh496 🙌
 
-<!--
-**Raleigh496/Raleigh496** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Product engineer · TypeScript & React
 
-Here are some ideas to get you started:
+**Interests:** developer tooling, self-hosting and side projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Random fact:** I prefer tabs, but I will not fight you about it.
+
+**Spoken languages:** Speaks Finnish, Polish & a bit of Vietnamese
+
+**Away from the keyboard:** Enjoys painting and photography. Trying to keep the plants alive.
+
+**What I'm up to:** Learning Ruby and Dart; Building a browser extension.
+
+**A few things about me:** Product engineer · TypeScript & React.
+
+**Daily drivers:** PHP, JavaScript, Swift, JavaScript & React, Dart, C & Linux
+
+Feel free to reach out if something here resonates.
